@@ -8,7 +8,7 @@ Papers on Gelsight technology and grippers
 
 ["Tracking Objects with Point Clouds from Vision and Touch"](http://groups.csail.mit.edu/robotics-center/public_papers/Izatt16.pdf) - Greg Izzat
 
-"Measurement of shear and slip with a GelSight tactile sensor"  - Wenzhen Yuan
+["Measurement of shear and slip with a GelSight tactile sensor"](http://ieeexplore.ieee.org/document/7139016/)  - Wenzhen Yuan
 
 
 ### Grasping & Tactile Sensing
