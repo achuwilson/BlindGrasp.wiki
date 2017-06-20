@@ -1,5 +1,5 @@
 Research papers relevant to grasping
 
-## Gelsight
+### Gelsight
 
 Papers on Gelsight technology and grippers
