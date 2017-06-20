@@ -13,4 +13,10 @@ Papers on Gelsight technology and grippers
 
 ### Grasping & Tactile Sensing
 
-["Measurement of shear and slip with a GelSight tactile sensor"](http://pasa.lira.dist.unige.it/pasapdf/455_Dahiya_etal2009.pdf)
+
+["Better manipulation with Human Inspired Tactile sensing"](http://pasa.lira.dist.unige.it/pasapdf/455_Dahiya_etal2009.pdf) - Ravinder S Dahiya
+
+
+["Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing"](http://mobilemanipulation.org/icra2011/images/c/cc/Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing.pdf) - Katherine J. Kuchenbecker ICRA2011 Workshop ppt
+
+["Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing"](http://ieeexplore.ieee.org/document/5976472/) - Joseph Romano
