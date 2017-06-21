@@ -20,3 +20,6 @@ Papers on Gelsight technology and grippers
 ["Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing"](http://mobilemanipulation.org/icra2011/images/c/cc/Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing.pdf) - Katherine J. Kuchenbecker ICRA2011 Workshop ppt
 
 ["Human-Inspired_Robotic_Grasp_Control_with_Tactile_Sensing"](http://ieeexplore.ieee.org/document/5976472/) - Joseph Romano
+
+### Gazebo
+["Soft body simulation in Gazebo"](https://engineering.jhu.edu/lcsr/wp-content/uploads/sites/48/2016/09/Hudson-Thomas-softbody-simulation-gazebo-final.pdf)
